@@ -1,0 +1,14 @@
+test_ai_blocks_immediate_threat (test_game.TestTicTacToe.test_ai_blocks_immediate_threat) ... ok
+test_ai_never_loses_from_empty_board (test_game.TestTicTacToe.test_ai_never_loses_from_empty_board) ... ok
+test_ai_takes_immediate_win (test_game.TestTicTacToe.test_ai_takes_immediate_win) ... ok
+test_draw (test_game.TestTicTacToe.test_draw) ... ok
+test_empty_board (test_game.TestTicTacToe.test_empty_board) ... ok
+test_horizontal_win (test_game.TestTicTacToe.test_horizontal_win) ... ok
+test_no_moves_after_win (test_game.TestTicTacToe.test_no_moves_after_win) ... ok
+test_occupied_cell_rejected (test_game.TestTicTacToe.test_occupied_cell_rejected) ... ok
+test_vertical_and_diagonal_wins (test_game.TestTicTacToe.test_vertical_and_diagonal_wins) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.148s
+
+OK
